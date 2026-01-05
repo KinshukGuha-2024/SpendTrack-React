@@ -1,3 +1,5 @@
+import { useState } from "react";
+
 const Login = () => {
   return (
     <>
@@ -110,7 +112,7 @@ const Login = () => {
 
             <p className="login-footer-text">
               Don't have an account?{" "}
-              <a className="link-primary" href="#">
+              <a className="link-primary" href="/auth/register">
                 Sign up now
               </a>
             </p>

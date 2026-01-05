@@ -43,7 +43,7 @@ const Footer = () => {
                             <a href="#">About Us</a>
                             <a href="#">Careers</a>
                             <a href="#">Legal</a>
-                            <a href="#">Contact</a>
+                            <a href="/contact">Contact</a>
                         </div>
                         </div>
 
